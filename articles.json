@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "totalResults": 5,
+  "articles": [
+    {
+      "source": { "id": "halovet-original", "name": "HaloVet Official" },
+      "author": "Drh. Rina Wijaya",
+      "title": "Jadwal Vaksinasi Kucing: Panduan Lengkap untuk Pemula",
+      "description": "Vaksinasi adalah benteng utama kesehatan kucing. Ketahui jenis vaksin inti (F3) dan vaksin rabies serta jadwal pemberian yang tepat mulai usia 6 minggu.",
+      "url": "https://www.halodoc.com/artikel/catat-ini-jadwal-vaksin-kucing-yang-tepat",
+      "urlToImage": "https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&w=800&auto=format&fit=crop",
+      "publishedAt": "2024-11-20T10:00:00Z",
+      "content": "Vaksinasi kucing sangat penting..."
+    },
+    {
+      "source": { "id": "royal-canin", "name": "Royal Canin" },
+      "author": "Drh. Budi Santoso",
+      "title": "Bahaya! 5 Makanan Manusia yang Beracun bagi Anjing",
+      "description": "Jangan sembarangan memberi makan anjing! Cokelat, anggur, bawang, dan pemanis buatan bisa sangat fatal. Pelajari efek sampingnya di sini.",
+      "url": "https://www.royalcanin.com/id/dogs/health-and-wellbeing/foods-that-are-toxic-to-dogs",
+      "urlToImage": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=800&auto=format&fit=crop",
+      "publishedAt": "2024-11-18T09:30:00Z",
+      "content": "Cokelat mengandung theobromine..."
+    },
+    {
+      "source": { "id": "pro-plan", "name": "Pro Plan Indonesia" },
+      "author": "Drh. Kevin M.",
+      "title": "Mengapa Sterilisasi Penting untuk Kesehatan Hewan?",
+      "description": "Steril bukan hanya soal mencegah kehamilan. Tindakan ini mencegah kanker, infeksi rahim, dan mengurangi kebiasaan kabur pada hewan jantan.",
+      "url": "https://www.proplan.co.id/tips-artikel/artikel-anjing/manfaat-sterilisasi-anjing",
+      "urlToImage": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=800&auto=format&fit=crop",
+      "publishedAt": "2024-11-15T14:20:00Z",
+      "content": "Sterilisasi membantu mengontrol populasi..."
+    },
+    {
+      "source": { "id": "halovet-tips", "name": "Pet Health Council" },
+      "author": "Drh. Anisa Putri",
+      "title": "Mengenali Tanda Kucing Stres & Cara Mengatasinya",
+      "description": "Kucing buang air sembarangan atau bersembunyi terus? Bisa jadi itu tanda stres. Kenali pemicunya seperti suara keras atau perubahan lingkungan.",
+      "url": "https://www.purina.co.id/artikel/kucing/kesehatan/perilaku/tanda-kucing-stres",
+      "urlToImage": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=800&auto=format&fit=crop",
+      "publishedAt": "2024-11-10T08:00:00Z",
+      "content": "Stres pada kucing bisa memicu penyakit..."
+    },
+    {
+      "source": { "id": "vet-emergency", "name": "Vet Emergency" },
+      "author": "Drh. Taufiq H.",
+      "title": "Pertolongan Pertama: Hewan Menelan Racun",
+      "description": "Jangan panik! Jika hewan menelan racun, jangan paksa muntah kecuali disuruh dokter. Segera bawa ke klinik dan bawa sampel racunnya.",
+      "url": "https://pethouse.co.id/artikel/pertolongan-pertama-keracunan",
+      "urlToImage": "https://images.unsplash.com/photo-1596272875729-ed2ff7d6d9c5?q=80&w=800&auto=format&fit=crop",
+      "publishedAt": "2024-11-05T11:45:00Z",
+      "content": "Keracunan adalah kondisi darurat..."
+    }
+  ]
+}
